@@ -1,0 +1,150 @@
+<!DOCTYPE html><html lang="pt-br">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Favela Xiters Panel</title><style>
+
+body{
+margin:0;
+font-family:Arial;
+background:radial-gradient(circle at top,#14002e,#040010);
+color:white;
+}
+
+.container{
+max-width:420px;
+margin:auto;
+padding:18px;
+}
+
+.panel{
+background:rgba(30,0,60,0.92);
+border-radius:28px;
+padding:22px;
+box-shadow:0 0 35px #7a00ff;
+margin-bottom:22px;
+animation:fade .6s ease;
+}
+
+.title{
+text-align:center;
+font-size:26px;
+color:#ff00ff;
+margin-bottom:10px;
+font-weight:bold;
+}
+
+.subtitle{
+text-align:center;
+font-size:13px;
+color:#00ffd5;
+margin-bottom:18px;
+}
+
+.section{
+margin-top:12px;
+font-size:14px;
+color:#b98cff;
+}
+
+.option{
+background:rgba(255,255,255,0.06);
+padding:12px;
+border-radius:14px;
+display:flex;
+justify-content:space-between;
+margin:7px 0;
+transition:.2s;
+}
+
+.option:hover{
+background:rgba(255,0,255,.18);
+}
+
+input[type="checkbox"]{
+accent-color:#ff00ff;
+transform:scale(1.2);
+}
+
+.slider{
+width:100%;
+margin-top:8px;
+}
+
+button{
+margin-top:16px;
+width:100%;
+padding:15px;
+border:none;
+border-radius:16px;
+font-size:16px;
+background:linear-gradient(90deg,#7a00ff,#ff00ff);
+color:white;
+box-shadow:0 0 18px #ff00ff;
+}
+
+.status{
+text-align:center;
+margin-top:12px;
+font-size:13px;
+color:#00ff9d;
+}
+
+.ff-character{
+width:150px;
+margin:18px auto;
+display:block;
+}
+
+@keyframes fade{
+from{opacity:0;transform:translateY(15px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+</style></head><body><div class="container"><div class="panel"><div class="title">FAVELA XITERS</div>
+<div class="subtitle">ANDROID SAFE • STREAMER SAFE • UNDETECTED STATUS</div><div class="section">AIMBOT SETTINGS</div><div class="option">Auto Headshot<input type="checkbox" checked></div>
+<div class="option">Precision Drag HS<input type="checkbox" checked></div>
+<div class="option">Ultra Tracking<input type="checkbox"></div>
+<div class="option">Magic Bullet<input type="checkbox"></div>
+<div class="option">Aim Prediction<input type="checkbox"></div>
+<div class="option">Instant Lock Target<input type="checkbox"></div>
+<div class="option">Scope Sync<input type="checkbox"></div>
+<div class="option">Dynamic Aim Boost<input type="checkbox"></div><div class="section">RAGE SETTINGS</div><div class="option">Rage Mode<input type="checkbox"></div>
+<div class="option">Rush Lock<input type="checkbox"></div>
+<div class="option">360° Target Lock<input type="checkbox"></div>
+<div class="option">Fast Switch Enemy<input type="checkbox"></div>
+<div class="option">Close Fight Assist<input type="checkbox"></div>
+<div class="option">Sniper Assist<input type="checkbox"></div>
+<div class="option">Laser Long Range<input type="checkbox"></div>
+<div class="option">Auto Fire Sync<input type="checkbox"></div><div class="section">VISUAL BOOST SETTINGS</div><div class="option">Enemy Highlight<input type="checkbox"></div>
+<div class="option">Head Circle Indicator<input type="checkbox"></div>
+<div class="option">Damage Indicator<input type="checkbox"></div>
+<div class="option">Safe Aim Stabilizer<input type="checkbox"></div>
+<div class="option">Anti Ban Protection<input type="checkbox"></div>
+<div class="option">Emulator Bypass<input type="checkbox"></div><label>HEADSHOT LEVEL</label> <input class="slider" type="range" min="0" max="100" value="95">
+
+<label>AIM FOV RANGE</label> <input class="slider" type="range" min="0" max="100" value="82">
+
+<button onclick="ativar()">ATIVAR CONFIG RAGE</button>
+
+<button onclick="abrirFF()">ABRIR FREE FIRE</button>
+
+<div class="status">SECURITY STATUS: ACTIVE • SERVER ONLINE • CONFIG LOADED</div></div><div class="panel"><div class="title">AIMLOCK TARGET</div><svg class="ff-character" viewBox="0 0 200 400" xmlns="http://www.w3.org/2000/svg"><circle cx="100" cy="80" r="26" stroke="#ff00ff" stroke-width="4" fill="none"/>
+<rect x="60" y="120" width="80" height="120" rx="20" stroke="#b300ff" stroke-width="4" fill="none"/><line x1="100" y1="40" x2="100" y2="360" stroke="#7a00ff" stroke-width="2" opacity="0.7"/>
+<line x1="40" y1="180" x2="160" y2="180" stroke="#7a00ff" stroke-width="2" opacity="0.7"/><circle cx="100" cy="80" r="10" fill="#ff00ff" opacity="0.7"/>
+<rect x="85" y="160" width="30" height="30" fill="#ff00ff" opacity="0.7"/></svg><div class="section">TARGET PRIORITY</div><div class="option">Head Priority<input type="checkbox" checked></div>
+<div class="option">Chest Backup<input type="checkbox"></div>
+<div class="option">Distance Detect<input type="checkbox"></div>
+<div class="option">Smart Switch<input type="checkbox"></div>
+<div class="option">Reaction Boost<input type="checkbox"></div>
+<div class="option">Close Combat Lock<input type="checkbox"></div>
+<div class="option">Sniper Sync<input type="checkbox"></div></div></div><script>
+function ativar(){
+alert("CONFIG FAVELA XITERS ATIVADA 🚀")
+}
+
+function abrirFF(){
+window.location.href = "intent://com.dts.freefireth#Intent;scheme=package;end";
+}
+</script></body>
+</html>
